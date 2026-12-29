@@ -100,5 +100,3 @@ With 2,000 results and the map open, 40 selection changes took **80.89 ms** in t
 ## License and development
 
 MiniDB builds on the earlier MiniDB engine and Studio code. The original [MIT notice](LICENSE) is preserved. Qt, PySide6 and Shiboken have separate terms. See [attribution and dependencies](docs/attribution.md).
-
-AI tools assisted with implementation, testing, documentation and release preparation. The project owner performed the Windows review. Independent certification is outside the scope of this candidate.
